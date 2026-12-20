@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="436" viewBox="0 0 920 436" role="img" aria-labelledby="title desc"><title id="title">预算从 3 变成 4，压缩范围怎样改变</title><desc id="desc">六条模拟消息。保留预算为 3 时，第 2 到 5 条可压缩。预算为 4 时只能压缩第 2 条，预算 33 时没有候选。</desc>
+<rect width="920" height="436" fill="#f7f8f3" rx="16"/><g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#173c3c">
+<text x="30" y="42" font-size="25" font-weight="690" text-anchor="start" fill="#173c3c">同一组工具调用，切点只能落在两侧</text>
+<text x="888" y="41" font-size="15" font-weight="550" text-anchor="end" fill="#56706c">DeepSeek Harness  /  固定输入</text>
+<text x="28" y="92" font-size="17" font-weight="500" text-anchor="start" fill="#173c3c">顺序</text>
+<text x="28" y="127" font-size="17" font-weight="500" text-anchor="start" fill="#173c3c">输入权重</text>
+<text x="210" y="93" font-size="17" font-weight="680" text-anchor="middle" fill="#173c3c">1  系统</text>
+<text x="210" y="126" font-size="20" font-weight="630" text-anchor="middle" fill="#346460">2</text>
+<text x="334" y="93" font-size="17" font-weight="680" text-anchor="middle" fill="#173c3c">2  用户</text>
+<text x="334" y="126" font-size="20" font-weight="630" text-anchor="middle" fill="#346460">5</text>
+<text x="458" y="93" font-size="17" font-weight="680" text-anchor="middle" fill="#173c3c">3  调用 A、B</text>
+<text x="458" y="126" font-size="20" font-weight="630" text-anchor="middle" fill="#346460">7</text>
+<text x="582" y="93" font-size="17" font-weight="680" text-anchor="middle" fill="#173c3c">4  结果 A</text>
+<text x="582" y="126" font-size="20" font-weight="630" text-anchor="middle" fill="#346460">9</text>
+<text x="706" y="93" font-size="17" font-weight="680" text-anchor="middle" fill="#173c3c">5  结果 B</text>
+<text x="706" y="126" font-size="20" font-weight="630" text-anchor="middle" fill="#346460">13</text>
+<text x="830" y="93" font-size="17" font-weight="680" text-anchor="middle" fill="#173c3c">6  答复</text>
+<text x="830" y="126" font-size="20" font-weight="630" text-anchor="middle" fill="#346460">3</text>
+<text x="28" y="163" font-size="15" font-weight="520" text-anchor="start" fill="#58716d">至少保留</text>
+<text x="76" y="208" font-size="21" font-weight="680" text-anchor="middle" fill="#173c3c">3</text>
+<rect x="152" y="176" width="116" height="48" rx="7" fill="#eff0eb" stroke="#d6dfd9" stroke-width="1.1"/>
+<text x="210" y="206" font-size="16" font-weight="570" text-anchor="middle" fill="#576863">系统</text>
+<rect x="276" y="176" width="488" height="48" rx="7" fill="#f9e7d6" stroke="#ddbc9c" stroke-width="1.1"/>
+<text x="520.0" y="207" font-size="17" font-weight="640" text-anchor="middle" fill="#8c4227">可压缩</text>
+<rect x="772" y="176" width="116" height="48" rx="7" fill="#d9eee5" stroke="#90bbaa" stroke-width="1.1"/>
+<text x="830.0" y="207" font-size="17" font-weight="640" text-anchor="middle" fill="#03594c">保留  3</text>
+<text x="76" y="273" font-size="21" font-weight="680" text-anchor="middle" fill="#173c3c">4</text>
+<rect x="152" y="241" width="116" height="48" rx="7" fill="#eff0eb" stroke="#d6dfd9" stroke-width="1.1"/>
+<text x="210" y="271" font-size="16" font-weight="570" text-anchor="middle" fill="#576863">系统</text>
+<rect x="276" y="241" width="116" height="48" rx="7" fill="#f9e7d6" stroke="#ddbc9c" stroke-width="1.1"/>
+<text x="334.0" y="272" font-size="17" font-weight="640" text-anchor="middle" fill="#8c4227">可压缩</text>
+<rect x="400" y="241" width="488" height="48" rx="7" fill="#d9eee5" stroke="#90bbaa" stroke-width="1.1"/>
+<text x="644.0" y="272" font-size="17" font-weight="640" text-anchor="middle" fill="#03594c">保留  32</text>
+<text x="76" y="338" font-size="21" font-weight="680" text-anchor="middle" fill="#173c3c">33</text>
+<rect x="152" y="306" width="116" height="48" rx="7" fill="#eff0eb" stroke="#d6dfd9" stroke-width="1.1"/>
+<text x="210" y="336" font-size="16" font-weight="570" text-anchor="middle" fill="#576863">系统</text>
+<rect x="276" y="306" width="612" height="48" rx="7" fill="#d9eee5" stroke="#90bbaa" stroke-width="1.1"/>
+<text x="582.0" y="337" font-size="17" font-weight="640" text-anchor="middle" fill="#03594c">保留  37</text>
+<path d="M396 138V366" stroke="#337668" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M768 138V366" stroke="#337668" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M396 153v-7h372v7" fill="none" stroke="#307568" stroke-width="2"/>
+<text x="582" y="166" font-size="15" font-weight="600" text-anchor="middle" fill="#266759">两次调用和两个结果</text>
+<text x="30" y="405" font-size="16" font-weight="510" text-anchor="start" fill="#45625d">保留量只计算非系统消息。权重由实验给定，图中每列代表一条消息。</text>
+</g></svg>

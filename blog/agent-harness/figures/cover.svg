@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 432" width="580" height="432" role="img" aria-labelledby="title desc">
+<title id="title">一条意图，两种可能的文件结果</title>
+<desc id="desc">一份数据库意图连接到两个文件轮廓。进程在写入前退出，文件不存在。在写入后退出，文件已经写入一行 once。</desc>
+<defs>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#99aba2" opacity=".58"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0 V5" stroke="#102f30" stroke-width="1"/></pattern>
+  <pattern id="mint" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0 V5" stroke="#007761" stroke-width="1.5"/></pattern>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 1L6 4L0 7" fill="none" stroke="#0f6957" stroke-width="1.1" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="10" y="12" width="562" height="402" fill="url(#dots)"/>
+<g fill="none" stroke="#829b91" stroke-width="1">
+<path d="M10 40V12H38 M542 12H570V40 M570 387V415H542 M38 415H10V387"/>
+<path d="M287 8v10 M282 13h10 M287 410v10 M282 415h10 M5 214h10 M10 209v10 M565 214h10 M570 209v10"/>
+</g>
+<g font-family="Menlo,Consolas,monospace" font-size="12" font-weight="500" letter-spacing="1.3" fill="#415c56">
+<text x="40" y="48">WRITE / 01</text><text x="542" y="391" text-anchor="end">RECOVERY</text>
+</g>
+<g fill="none" stroke="#0f6957" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M197 224H272Q291 224 291 205V131Q291 110 311 110H351" stroke-dasharray="5 6" marker-end="url(#arrow)"/>
+<path d="M197 224H272Q291 224 291 243V299Q291 318 311 318H351" marker-end="url(#arrow)"/>
+<circle cx="291" cy="224" r="7" fill="#f9f8f2"/>
+</g>
+<g stroke="#133d37" stroke-width="2.2" stroke-linejoin="round">
+<path fill="#c1ded0" d="M48 244V280C48 298 87 313 136 313S224 298 224 280V244Z"/>
+<path fill="url(#mint)" d="M48 244V280C48 298 87 313 136 313S224 298 224 280V244Z"/>
+<ellipse cx="136" cy="244" rx="88" ry="33" fill="#f9faf6"/>
+<path fill="#0c6557" d="M48 201V237C48 255 87 270 136 270S224 255 224 237V201Z"/>
+<ellipse cx="136" cy="201" rx="88" ry="33" fill="#f9faf6"/>
+<path fill="#b0dfc9" d="M48 158V194C48 212 87 227 136 227S224 212 224 194V158Z"/>
+<ellipse cx="136" cy="158" rx="88" ry="33" fill="#f3fbf1"/>
+<ellipse cx="136" cy="158" rx="70" ry="23" stroke-width="1.3" fill="none"/>
+</g>
+<g fill="#133d37"><circle cx="76" cy="199" r="3.2"/><circle cx="88" cy="203" r="3.2"/></g>
+<g fill="#f4f8ef"><circle cx="76" cy="242" r="3.2"/><circle cx="88" cy="246" r="3.2"/></g>
+<text x="136" y="164" text-anchor="middle" fill="#143d37" font-family="Menlo,Consolas,monospace" font-weight="700" font-size="16" letter-spacing="2">INTENT</text>
+<path d="M135 320V340" stroke="#133d37" stroke-width="1.5"/>
+<g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-weight="600" font-size="18">
+<text x="136" y="367" fill="#133d37" text-anchor="middle">意图已提交</text>
+</g>
+<g transform="translate(368 48)" stroke-linejoin="round">
+<path d="M0 0 H82 L111 31 V123 H0 Z" fill="#f8f8f1" stroke="#8b9c96" stroke-dasharray="6 4" stroke-width="2"/>
+<path d="M82 0V31H111" fill="none" stroke="#8b9c96" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M44 55L68 79M68 55L44 79" stroke="#af472a" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(368 244)" stroke-linejoin="round">
+<path fill="url(#hatch)" d="M9 9H91L120 40V132H9Z"/>
+<path d="M0 0 H82 L111 31 V123 H0 Z" fill="#fffef7" stroke="#153d37" stroke-width="2.3"/>
+<path d="M82 0V31H111Z" fill="#b2dccc" stroke="#153d37" stroke-width="2.1"/>
+<path d="M16 28H58M16 42H71M16 97H85" stroke="#6d887a" stroke-width="2"/>
+<rect x="12" y="56" width="87" height="27" fill="#c7e9d8"/>
+<text x="55" y="76" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-weight="600" fill="#0c6557" font-size="18">+ once</text>
+</g>
+<g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-weight="630" font-size="16">
+<text x="424" y="199" text-anchor="middle" fill="#a43e22">写入前中断</text>
+<text x="424" y="231" text-anchor="middle" fill="#0c6557">写入后中断</text>
+</g>
+<g font-family="Menlo,Consolas,monospace" font-size="16" font-weight="bold" text-anchor="middle">
+<circle cx="292" cy="110" r="16" fill="#af472a"/><text x="292" y="116" fill="#fff">A</text>
+<circle cx="292" cy="318" r="16" fill="#0f6957"/><text x="292" y="324" fill="#fff">B</text>
+</g>
+</svg>

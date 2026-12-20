@@ -1,0 +1,42 @@
+{
+  "langgraph": "1.3.5",
+  "checkpoint": "4.4.1",
+  "cases": [
+    {
+      "shape": "same",
+      "approve": true,
+      "callsAtPause": 1,
+      "callsAfterResume": 2
+    },
+    {
+      "shape": "same",
+      "approve": false,
+      "callsAtPause": 1,
+      "callsAfterResume": 2
+    },
+    {
+      "shape": "separate",
+      "approve": true,
+      "callsAtPause": 1,
+      "callsAfterResume": 1
+    },
+    {
+      "shape": "separate",
+      "approve": false,
+      "callsAtPause": 1,
+      "callsAfterResume": 1
+    },
+    {
+      "shape": "after",
+      "approve": true,
+      "callsAtPause": 0,
+      "callsAfterResume": 1
+    },
+    {
+      "shape": "after",
+      "approve": false,
+      "callsAtPause": 0,
+      "callsAfterResume": 0
+    }
+  ]
+}

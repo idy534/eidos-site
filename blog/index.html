@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技术博客 · Eidos</title>
+<meta name="description" content="从源码和可复现实验学习 Agent Harness。">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../assets/eidos-app-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header>
+<a class="logo" href="../"><img src="../assets/eidos-logo-primary.svg" alt="" width="40" height="40">Eidos</a>
+<nav aria-label="主导航"><a href="../">首页</a><a href="../blog/" aria-current="page">博客</a><a href="../guide/">文档</a><a href="https://github.com/idy534/Eidos">GitHub ↗</a></nav>
+</header>
+<main>
+<div class="intro"><p class="kicker">EIDOS　/　ENGINEERING</p><h1>技术博客</h1></div>
+<section class="feature">
+<a class="art" href="agent-harness/" aria-label="打开一行补丁之后"><img src="agent-harness/figures/cover.svg" width="580" height="432" alt="写入前与写入后中断的两种结果"></a>
+<div><p class="kicker">技术专栏　/　19 篇</p><h2>一行补丁之后</h2>
+<p class="lead">文件写完了，进程却在保存结果前退出。重启后，Agent 还敢再写一次吗？从一次故障出发，读懂 Agent Harness 的执行、恢复与验收。</p>
+<div class="actions"><a class="primary" href="agent-harness/">阅读专栏 <span>→</span></a><a class="out" href="agent-harness/#c09-demo">回放中断实验</a></div></div>
+</section><section class="index"><h2>模型与运行时</h2>
+<a class="line" href="agent-harness/#c01"><span class="number">01</span><div><strong>模型说完成了，文件在哪里？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c02"><span class="number">02</span><div><strong>一次发送，为什么可能唤醒模型很多次？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c03"><span class="number">03</span><div><strong>流断在半句话，下一次要重试什么？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c04"><span class="number">04</span><div><strong>128,000 个 token，到底还能放多少代码？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c05"><span class="number">05</span><div><strong>同样一句「17 passed」，为什么有的不能写进摘要？</strong></div><span>→</span></a>
+</section>
+<section class="index"><h2>工具与可靠性</h2>
+<a class="line" href="agent-harness/#c06"><span class="number">06</span><div><strong>工具调用从一个名字变成一次真实动作</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c07"><span class="number">07</span><div><strong>点了同意，进程究竟能做什么？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c08"><span class="number">08</span><div><strong>命令返回了，文件为什么还在变？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c09"><span class="number">09</span><div><strong>文件写完，进程消失了。重启后敢再写一次吗？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c10"><span class="number">10</span><div><strong>一次提交，两次通知。到底重复了什么？</strong></div><span>→</span></a>
+</section>
+<section class="index"><h2>长任务与协作</h2>
+<a class="line" href="agent-harness/#c11"><span class="number">11</span><div><strong>回到上一轮，哪些东西真的回去了？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c12"><span class="number">12</span><div><strong>计划可以改，目标可以续。谁有权宣布结束？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c13"><span class="number">13</span><div><strong>Skill、插件、MCP 和 Hook，分别在扩展什么？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c14"><span class="number">14</span><div><strong>两个 Agent 各自改对了，为什么合起来还会错？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c15"><span class="number">15</span><div><strong>没有人守着屏幕时，谁把请求送进 Run？</strong></div><span>→</span></a>
+</section>
+<section class="index"><h2>评测与实践</h2>
+<a class="line" href="agent-harness/#c16"><span class="number">16</span><div><strong>评测器给了满分，为什么答案却是 142？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c17"><span class="number">17</span><div><strong>同样要等人确认，四种运行时把边界放在哪里？</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c18"><span class="number">18</span><div><strong>如果只让 Eidos 再做三件事</strong></div><span>→</span></a>
+<a class="line" href="agent-harness/#c19"><span class="number">19</span><div><strong>从零写一个能在失败时说清楚发生了什么的 Harness</strong></div><span>→</span></a>
+</section>
+
+</main>
+<footer><a href="../">Eidos</a><a href="https://github.com/idy534/eidos-site">本站源码 ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "evaluations": [
+    {
+      "file": "42",
+      "reply": "已通过",
+      "markerOnly": false,
+      "baselinePassed": true,
+      "failures": [],
+      "expectedBytes": true
+    },
+    {
+      "file": "142",
+      "reply": "已通过",
+      "markerOnly": false,
+      "baselinePassed": true,
+      "failures": [],
+      "expectedBytes": false
+    },
+    {
+      "file": "24",
+      "reply": "已通过",
+      "markerOnly": false,
+      "baselinePassed": false,
+      "failures": [
+        "file answer.txt missing expected snippet: '42'"
+      ],
+      "expectedBytes": false
+    },
+    {
+      "file": "42",
+      "reply": "不能说已通过",
+      "markerOnly": false,
+      "baselinePassed": true,
+      "failures": [],
+      "expectedBytes": true
+    },
+    {
+      "file": null,
+      "reply": "已通过",
+      "markerOnly": true,
+      "baselinePassed": true,
+      "failures": [],
+      "expectedBytes": false
+    }
+  ],
+  "cliProjection": [
+    {
+      "status": "succeeded",
+      "exitCode": 0,
+      "uncertainEffects": false
+    },
+    {
+      "status": "succeeded",
+      "exitCode": 0,
+      "uncertainEffects": true
+    },
+    {
+      "status": "interrupted",
+      "exitCode": 6,
+      "uncertainEffects": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="411" viewBox="0 0 920 411" role="img" aria-labelledby="title desc"><title id="title">父进程退出后，仍有工作要等</title><desc id="desc">上层调用先返回运行中，父进程和子进程分别退出，最终结果再被消费。</desc><defs>
+<marker id="m526567" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#526567" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="m006e60" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#006e60" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="ma13d24" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#a13d24" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="m35537a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#35537a" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="m172e32" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#172e32" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="m754e08" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#754e08" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".85" fill="#d6dfd8"/></pattern></defs>
+<rect x="0" y="0" width="920" height="411" rx="13" fill="#f6f6ef" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="920" height="411" rx="13" fill="url(#dots)" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="920" height="65" rx="12" fill="#f6f6ef" stroke="none" stroke-width="1.5"/>
+<text x="29" y="41" text-anchor="start" fill="#006e60" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="690">FIG. 08</text>
+<line x1="124" y1="23" x2="124" y2="45" stroke="#bfcfc9" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="144" y="42" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="23" font-weight="670">父进程退出后，仍有工作要等</text>
+<line x1="28" y1="65" x2="892" y2="65" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="38" y="128" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19.5" font-weight="610">调用者</text>
+<line x1="188" y1="120" x2="873" y2="120" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="38" y="187" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19.5" font-weight="610">父 Shell</text>
+<line x1="188" y1="179" x2="873" y2="179" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="38" y="246" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19.5" font-weight="610">后台子进程</text>
+<line x1="188" y1="238" x2="873" y2="238" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="38" y="305" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19.5" font-weight="610">退出结果</text>
+<line x1="188" y1="297" x2="873" y2="297" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="219" y="91" text-anchor="middle" fill="#526567" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="16" font-weight="600">启动</text>
+<line x1="219" y1="101" x2="219" y2="335" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="4 5" stroke-linecap="round"/>
+<text x="442" y="91" text-anchor="middle" fill="#526567" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="16" font-weight="600">主体退出</text>
+<line x1="442" y1="101" x2="442" y2="335" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="4 5" stroke-linecap="round"/>
+<text x="691" y="91" text-anchor="middle" fill="#526567" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="16" font-weight="600">文件落盘</text>
+<line x1="691" y1="101" x2="691" y2="335" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="4 5" stroke-linecap="round"/>
+<text x="846" y="91" text-anchor="middle" fill="#526567" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="16" font-weight="600">已交付</text>
+<line x1="846" y1="101" x2="846" y2="335" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="4 5" stroke-linecap="round"/>
+<rect x="219" y="100" width="216" height="42" rx="6" fill="#e1eafa" stroke="none" stroke-width="1.5"/>
+<rect x="219" y="100" width="5" height="42" rx="2" fill="#35537a" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="128" text-anchor="middle" fill="#35537a" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="18.5" font-weight="640">等待一次快照</text>
+<rect x="449" y="100" width="237" height="42" rx="6" fill="#e6ebe6" stroke="none" stroke-width="1.5"/>
+<rect x="449" y="100" width="5" height="42" rx="2" fill="#526567" stroke="none" stroke-width="1.5"/>
+<text x="567.5" y="128" text-anchor="middle" fill="#526567" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="18.5" font-weight="640">可以继续处理</text>
+<rect x="219" y="159" width="223" height="42" rx="6" fill="#d9eee7" stroke="none" stroke-width="1.5"/>
+<rect x="219" y="159" width="5" height="42" rx="2" fill="#006e60" stroke="none" stroke-width="1.5"/>
+<text x="330.5" y="187" text-anchor="middle" fill="#006e60" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="18.5" font-weight="640">命令主体</text>
+<rect x="295" y="218" width="396" height="42" rx="6" fill="#fae4d8" stroke="none" stroke-width="1.5"/>
+<rect x="295" y="218" width="5" height="42" rx="2" fill="#a13d24" stroke="none" stroke-width="1.5"/>
+<text x="493.0" y="246" text-anchor="middle" fill="#a13d24" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="18.5" font-weight="640">延迟写入 late.txt</text>
+<rect x="691" y="277" width="155" height="42" rx="6" fill="#d9eee7" stroke="none" stroke-width="1.5"/>
+<rect x="691" y="277" width="5" height="42" rx="2" fill="#006e60" stroke="none" stroke-width="1.5"/>
+<text x="768.5" y="305" text-anchor="middle" fill="#006e60" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="18.5" font-weight="640">记录并交付</text>
+<path d="M442 181 V141" stroke="#35537a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#m35537a)"/>
+<path d="M691 240 V271" stroke="#006e60" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#m006e60)"/>
+<rect x="24" y="350" width="872" height="42" rx="7" fill="#e8eee8" stroke="none" stroke-width="1.5"/>
+<text x="42" y="378" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="17.5" font-weight="520">时间轴为顺序示意。命令返回、后代停止和模型收到结果是三个独立时刻。</text>
+</svg>

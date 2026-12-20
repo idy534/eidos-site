@@ -1,0 +1,23 @@
+{
+  "mapping": {
+    "api": false,
+    "web": true
+  },
+  "before": {
+    "original_api": "v1",
+    "managed_api": "v1",
+    "web": "v1"
+  },
+  "changed": {
+    "original_api": "v1",
+    "managed_api": "v2",
+    "web": "v2"
+  },
+  "activeRewind": "SESSION_ACTIVE",
+  "run": "succeeded",
+  "rewound": {
+    "original_api": "v1",
+    "managed_api": "v1",
+    "web": "v2"
+  }
+}

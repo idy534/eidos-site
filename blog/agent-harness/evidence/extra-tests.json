@@ -1,0 +1,317 @@
+[
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_deepest_rule_is_kept_whole_when_the_root_rule_is_too_large",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_falls_back_from_empty_override_to_native_then_compatibility",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_never_reads_above_workspace_root",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_records_hash_source_shadow_and_read_warning",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_resolved_instructions_rebuild_identically_in_another_process",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_resolves_from_workspace_root_to_cwd_in_stable_order",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_selects_only_first_non_empty_candidate_and_records_shadowed",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_total_budget_truncates_on_a_utf8_boundary",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_touched_files_load_their_directory_rules_after_the_cwd_chain",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_touched_rule_files_are_limited",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ProjectRuleResolverTests",
+    "name": "test_truncation_ends_on_a_line_and_names_the_next_line",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ResolutionPersistenceTests",
+    "name": "test_reading_a_subdirectory_file_loads_its_rules_on_the_next_step",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_r4a_resolution.ResolutionPersistenceTests",
+    "name": "test_current_step_is_immutable_and_next_step_reads_changed_rules",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_context_prefix_stability",
+    "name": "test_later_requests_extend_the_earlier_request",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_context_prefix_stability",
+    "name": "test_memory_index_is_fixed_for_one_run_and_follows_revocation",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_context_prefix_stability",
+    "name": "test_memory_index_budget_does_not_follow_the_remaining_space",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_repository_retrieval",
+    "name": "test_hybrid_retrieval_is_deterministic_explainable_and_exact_symbols_rank_first",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_runtime_context.ContextPersistenceTests",
+    "name": "test_pending_input_arriving_during_final_sampling_gets_another_boundary",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_runtime_context.ContextPersistenceTests",
+    "name": "test_parallel_read_tools_run_together_and_persist_in_batch_order",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_runtime_context.ContextPersistenceTests",
+    "name": "test_cancellation_stops_a_running_parallel_read_batch",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_loop_recovery.LoopRecoveryTests",
+    "name": "test_exact_duplicate_read_gets_generic_recovery_and_can_continue",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_loop_recovery.LoopRecoveryTests",
+    "name": "test_recovery_continues_when_model_chooses_a_new_investigation_path",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_loop_recovery.LoopRecoveryTests",
+    "name": "test_repeated_duplicate_calls_are_skipped_without_stopping_run",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_loop_recovery.LoopRecoveryTests",
+    "name": "test_shell_commits_one_completed_item",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_loop_recovery.LoopRecoveryTests",
+    "name": "test_unresolved_shell_allows_progress_and_truthful_completion",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_responses_preserves_native_message_phase_and_turn_control[None]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_responses_preserves_native_message_phase_and_turn_control[False]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_responses_preserves_native_message_phase_and_turn_control[True]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_pydantic_response_preserves_text_part_phase",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_invalid_native_turn_control_is_rejected[false]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_invalid_native_turn_control_is_rejected[0]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_invalid_native_turn_control_is_rejected[value2]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_invalid_native_turn_control_is_rejected[value3]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_mixed_native_message_phases_are_not_fabricated_as_final",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_both_history_encoders_preserve_known_assistant_phase",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_turn_control",
+    "name": "test_unknown_history_phase_does_not_create_a_provider_final_label",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_retry_recovery",
+    "name": "test_billing_errors_override_http_retry_status[insufficient_quota]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_retry_recovery",
+    "name": "test_billing_errors_override_http_retry_status[credit_balance_exhausted]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_retry_recovery",
+    "name": "test_billing_errors_override_http_retry_status[project_spend_limit_exceeded]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_retry_recovery",
+    "name": "test_billing_errors_override_http_retry_status[insufficient_balance]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_model_retry_recovery",
+    "name": "test_retry_after_longer_than_window_is_not_shortened",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_permission_path_identity",
+    "name": "test_grant_directory_replaced_by_link_no_longer_materializes",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_permission_path_identity",
+    "name": "test_link_to_private_data_is_evaluated_at_its_target",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_remote_connections",
+    "name": "test_remote_tool_uses_session_target_approval_and_durable_intent[manual-approve-ok]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_remote_connections",
+    "name": "test_remote_tool_uses_session_target_approval_and_durable_intent[manual-reject-user_rejected]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_remote_connections",
+    "name": "test_remote_tool_uses_session_target_approval_and_durable_intent[auto_review-approve-ok]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_remote_connections",
+    "name": "test_remote_tool_uses_session_target_approval_and_durable_intent[full_access-approve-ok]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_remote_connections",
+    "name": "test_remote_tool_uses_session_target_approval_and_durable_intent[manual-remove_after_prompt-ssh_connection_unavailable]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_remote_connections",
+    "name": "test_remote_disconnect_is_persisted_without_replay_after_restart",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_remote_connections",
+    "name": "test_run_cancel_persists_unknown_ssh_result",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_agent_pty",
+    "name": "test_pty_contracts_keep_pipe_default_and_reject_invalid_controls",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_agent_pty",
+    "name": "test_pipe_eof_and_pty_half_close_have_distinct_behavior",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_agent_pty",
+    "name": "test_handled_pty_ctrl_c_keeps_process_alive_until_explicit_stop",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_agent_pty",
+    "name": "test_live_output_revision_prevents_paging_changed_retained_view",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_shell_background_sessions",
+    "name": "test_final_result_waits_for_background_writes",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_shell_background_sessions",
+    "name": "test_run_end_still_marks_an_interrupted_foreground_command_uncertain",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_background_tasks",
+    "name": "test_final_transaction_defers_on_an_undelivered_result",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_background_tasks",
+    "name": "test_cancel_during_the_wait_wins_over_a_late_exit",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_read_tool_output.ReadToolOutputTests",
+    "name": "test_last_page_does_not_claim_the_original_output_was_complete",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_read_tool_output.ReadToolOutputTests",
+    "name": "test_every_offset_inside_a_four_byte_character_reads_it_whole_and_advances",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_run_tool_allowlist",
+    "name": "test_tool_outside_the_allowlist_is_never_dispatched",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_run_tool_allowlist",
+    "name": "test_damaged_allowlist_fails_closed",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_session_managed_worktree",
+    "name": "test_two_managed_sessions_isolate_files_and_execution_tools",
+    "result": "passed"
+  }
+]

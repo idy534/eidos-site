@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="411" viewBox="0 0 920 411" role="img" aria-labelledby="title desc"><title id="title">把三项优化写成能失败的测试</title><desc id="desc">路线按三个可复现实验组织，先确定交付条件，再核对不确定影响，最后处理跨仓集成。</desc><defs>
+<marker id="m526567" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#526567" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="m006e60" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#006e60" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="ma13d24" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#a13d24" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="m35537a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#35537a" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="m172e32" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#172e32" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<marker id="m754e08" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#754e08" stroke-width="1.25" stroke-linejoin="round"/></marker>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".85" fill="#d6dfd8"/></pattern></defs>
+<rect x="0" y="0" width="920" height="411" rx="13" fill="#f6f6ef" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="920" height="411" rx="13" fill="url(#dots)" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="920" height="65" rx="12" fill="#f6f6ef" stroke="none" stroke-width="1.5"/>
+<text x="29" y="41" text-anchor="start" fill="#006e60" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="690">FIG. 18</text>
+<line x1="124" y1="23" x2="124" y2="45" stroke="#bfcfc9" stroke-width="2" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="144" y="42" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="23" font-weight="670">把三项优化写成能失败的测试</text>
+<line x1="28" y1="65" x2="892" y2="65" stroke="#bfcfc9" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="54" cy="126" r="17" fill="#172e32" stroke="none" stroke-width="1.6"/>
+<text x="54" y="131.7" text-anchor="middle" fill="#ffffff" font-family="Menlo,Consolas,monospace" font-size="16.5" font-weight="680">1</text>
+<text x="84" y="135" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="20" font-weight="650">可信验收</text>
+<rect x="231" y="96" width="302" height="61" rx="8" fill="#fae4d8" stroke="none" stroke-width="1.5"/>
+<text x="382" y="135" text-anchor="middle" fill="#a13d24" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19" font-weight="600">把 42 换成 142</text>
+<path d="M544 126 L590 126" stroke="#006e60" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#m006e60)"/>
+<rect x="601" y="96" width="283" height="61" rx="8" fill="#d9eee7" stroke="none" stroke-width="1.5"/>
+<text x="742" y="135" text-anchor="middle" fill="#006e60" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19" font-weight="600">不得显示已验证</text>
+<circle cx="54" cy="206" r="17" fill="#172e32" stroke="none" stroke-width="1.6"/>
+<text x="54" y="211.7" text-anchor="middle" fill="#ffffff" font-family="Menlo,Consolas,monospace" font-size="16.5" font-weight="680">2</text>
+<text x="84" y="215" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="20" font-weight="650">中断核对</text>
+<rect x="231" y="176" width="302" height="61" rx="8" fill="#fae4d8" stroke="none" stroke-width="1.5"/>
+<text x="382" y="215" text-anchor="middle" fill="#a13d24" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19" font-weight="600">在写入后切断进程</text>
+<path d="M544 206 L590 206" stroke="#006e60" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#m006e60)"/>
+<rect x="601" y="176" width="283" height="61" rx="8" fill="#d9eee7" stroke="none" stroke-width="1.5"/>
+<text x="742" y="215" text-anchor="middle" fill="#006e60" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19" font-weight="600">不得自动重发</text>
+<circle cx="54" cy="286" r="17" fill="#172e32" stroke="none" stroke-width="1.6"/>
+<text x="54" y="291.7" text-anchor="middle" fill="#ffffff" font-family="Menlo,Consolas,monospace" font-size="16.5" font-weight="680">3</text>
+<text x="84" y="295" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="20" font-weight="650">跨仓交付</text>
+<rect x="231" y="256" width="302" height="61" rx="8" fill="#fae4d8" stroke="none" stroke-width="1.5"/>
+<text x="382" y="295" text-anchor="middle" fill="#a13d24" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19" font-weight="600">第二个根保留 v2</text>
+<path d="M544 286 L590 286" stroke="#006e60" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#m006e60)"/>
+<rect x="601" y="256" width="283" height="61" rx="8" fill="#d9eee7" stroke="none" stroke-width="1.5"/>
+<text x="742" y="295" text-anchor="middle" fill="#006e60" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="19" font-weight="600">不得宣称全部恢复</text>
+<rect x="24" y="350" width="872" height="42" rx="7" fill="#e8eee8" stroke="none" stroke-width="1.5"/>
+<text x="42" y="378" text-anchor="start" fill="#172e32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="17.5" font-weight="520">以上是建议的验收条件。执行变更前，先让旧版本稳定复现对应反例。</text>
+</svg>

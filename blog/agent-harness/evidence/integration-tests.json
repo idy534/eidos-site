@@ -1,0 +1,227 @@
+[
+  {
+    "suite": "runtime.tests.test_plugins.PluginCatalogTests",
+    "name": "test_run_snapshot_is_immutable_and_active_reference_defers_resource_cleanup",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_skill_access.SkillAccessTests",
+    "name": "test_explicit_activation_uses_only_snapshot_locator_and_records_provenance",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_phase4a_tool_context.Phase4ASkillContextTests",
+    "name": "test_selected_skill_does_not_carry_to_later_run",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_codex_hooks",
+    "name": "test_pre_tool_denial_keeps_tool_unexecuted_and_model_can_continue",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_codex_hooks",
+    "name": "test_post_tool_feedback_changes_projection_and_preserves_canonical_result",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_codex_hooks",
+    "name": "test_revocation_blocks_new_invocation_from_frozen_snapshot",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_codex_hooks",
+    "name": "test_recovery_records_unknown_once_and_never_replays",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_mcp.McpManagerTests",
+    "name": "test_cancel_wins_over_a_late_read_only_mcp_result",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_mcp.McpManagerTests",
+    "name": "test_direct_mcp_call_retains_approval_and_restart_history",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_mcp.McpManagerTests",
+    "name": "test_unlisted_mcp_tool_is_reported_then_found_through_tool_search",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_teams",
+    "name": "test_review_flow_requires_own_evidence_and_unblocks_dependents",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_teams",
+    "name": "test_task_dependencies_reject_cycles_and_update_needs_current_version",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_teams",
+    "name": "test_team_mode_end_to_end_through_the_engine",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_agent_workspaces",
+    "name": "test_delivery_merges_parent_edits_and_reports_conflicts_without_writing",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_agent_workspaces",
+    "name": "test_worktree_child_starts_from_uncommitted_parent_state_and_spawn_replays[local]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_agent_workspaces",
+    "name": "test_worktree_child_starts_from_uncommitted_parent_state_and_spawn_replays[worktree]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_multi_workspace_execution",
+    "name": "test_primary_worktree_maps_only_its_source_checkout_subdirectories",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_session_fork_application",
+    "name": "test_worktree_fork_copies_current_changes_without_creating_a_run_or_modifying_source[local]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_session_fork_application",
+    "name": "test_worktree_fork_copies_current_changes_without_creating_a_run_or_modifying_source[worktree]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_guardrails",
+    "name": "test_goal_token_guardrail_pauses_resets_on_resume_and_re_pauses",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_automations",
+    "name": "test_claim_admission_is_atomic_busy_and_version_guarded",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_automations",
+    "name": "test_admission_rolls_back_run_and_occurrence_on_failure",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_automations",
+    "name": "test_scheduler_pauses_expired_once_without_catchup",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_automations",
+    "name": "test_once_stops_on_submission_and_unknown_effects_do_not_block_reschedule",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_channels",
+    "name": "test_inbound_dedup_and_atomic_run_origin",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_channels",
+    "name": "test_delivery_claim_and_restart_never_blindly_resend",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_channels",
+    "name": "test_cancellation_during_send_marks_unknown_and_stops",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_personal",
+    "name": "test_cancel_wins_over_late_proposal",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_personal",
+    "name": "test_approval_parks_only_one_work_and_delivers_after_resolution",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields0-run0-0]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields1-run1-1]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields2-run2-5]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields3-run3-6]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields4-run4-6]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields5-run5-3]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields6-run6-4]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields7-run7-5]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields8-run8-130]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields9-run9-143]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields10-run10-0]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields11-run11-6]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields12-run12-6]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_input_parsing",
+    "name": "test_exit_codes[fields13-run13-130]",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_exec",
+    "name": "test_stream_json_is_one_event_per_line_ending_with_the_result",
+    "result": "passed"
+  },
+  {
+    "suite": "runtime.tests.test_cli_exec",
+    "name": "test_runtime_death_mid_run_is_reported_as_uncertain",
+    "result": "passed"
+  }
+]

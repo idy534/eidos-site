@@ -1,0 +1,26 @@
+{
+  "E": [
+    "idy534/Eidos",
+    "bfe5ceb289be3c393384263a6589848a4d6bf228"
+  ],
+  "C": [
+    "openai/codex",
+    "970111f6cb62cc02fe36a82ea7d71b37a2889c97"
+  ],
+  "D": [
+    "deepseek-ai/deepseek-harness",
+    "4b399c39a6d1479cd84ca591b4d7c88e24d38a96"
+  ],
+  "L": [
+    "langchain-ai/langgraph",
+    "a17c5dc0f228aeec0306ff935080b1a8479b1ea2"
+  ],
+  "A": [
+    "anthropics/sandbox-runtime",
+    "49abe53d05cc28c6de5cf9d556aa397598608ffd"
+  ],
+  "S": [
+    "anthropics/claude-agent-sdk-python",
+    "a1ee24436e8d3e16ef8ae070d48df18142621372"
+  ]
+}

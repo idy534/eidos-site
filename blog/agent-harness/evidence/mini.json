@@ -1,0 +1,68 @@
+{
+  "correct": {
+    "status": "succeeded",
+    "claim": "done",
+    "accepted": true,
+    "calls": {
+      "w1": "written"
+    },
+    "observations": [
+      "intent w1",
+      "wrote w1",
+      "read 42",
+      "succeeded"
+    ],
+    "disk": "42"
+  },
+  "incorrect": {
+    "status": "succeeded",
+    "claim": "done",
+    "accepted": false,
+    "calls": {
+      "w1": "written"
+    },
+    "observations": [
+      "intent w1",
+      "wrote w1",
+      "read 24",
+      "succeeded"
+    ],
+    "disk": "24"
+  },
+  "rejected": {
+    "status": "denied",
+    "claim": null,
+    "accepted": null,
+    "calls": {},
+    "observations": [
+      "denied"
+    ],
+    "disk": null
+  },
+  "before": {
+    "status": "interrupted",
+    "claim": null,
+    "accepted": null,
+    "calls": {
+      "w1": "unknown"
+    },
+    "observations": [
+      "intent w1",
+      "inspect before taking any further action"
+    ],
+    "disk": null
+  },
+  "after": {
+    "status": "interrupted",
+    "claim": null,
+    "accepted": null,
+    "calls": {
+      "w1": "unknown"
+    },
+    "observations": [
+      "intent w1",
+      "inspect before taking any further action"
+    ],
+    "disk": "42"
+  }
+}

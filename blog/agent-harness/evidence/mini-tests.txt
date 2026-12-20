@@ -1,0 +1,19 @@
+test_cancel_while_awaiting_permission (__main__.LessonTests.test_cancel_while_awaiting_permission) ... ok
+test_conflicting_id_cannot_replace_old_write (__main__.LessonTests.test_conflicting_id_cannot_replace_old_write) ... ok
+test_cut_after_intent (__main__.LessonTests.test_cut_after_intent) ... ok
+test_cut_after_write (__main__.LessonTests.test_cut_after_write) ... ok
+test_failed_event_rolls_back_intent (__main__.LessonTests.test_failed_event_rolls_back_intent) ... ok
+test_late_reply_loses_to_cancel (__main__.LessonTests.test_late_reply_loses_to_cancel) ... ok
+test_missing_file_cannot_pass (__main__.LessonTests.test_missing_file_cannot_pass) ... ok
+test_model_receives_observation (__main__.LessonTests.test_model_receives_observation) ... ok
+test_no_progress_is_bounded (__main__.LessonTests.test_no_progress_is_bounded) ... ok
+test_refusal_leaves_no_intent (__main__.LessonTests.test_refusal_leaves_no_intent) ... ok
+test_reuse_preserves_a_later_edit_and_rechecks_current_file (__main__.LessonTests.test_reuse_preserves_a_later_edit_and_rechecks_current_file) ... ok
+test_same_id_reuses_observation (__main__.LessonTests.test_same_id_reuses_observation) ... ok
+test_unsupported_tool_never_asks_for_permission (__main__.LessonTests.test_unsupported_tool_never_asks_for_permission) ... ok
+test_wrong_value_can_be_written_but_fails_acceptance (__main__.LessonTests.test_wrong_value_can_be_written_but_fails_acceptance) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.028s
+
+OK

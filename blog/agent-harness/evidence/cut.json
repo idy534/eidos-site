@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "seq": 1,
+      "tokens": 2
+    },
+    {
+      "seq": 2,
+      "tokens": 5
+    },
+    {
+      "seq": 3,
+      "tokens": 7
+    },
+    {
+      "seq": 4,
+      "tokens": 9
+    },
+    {
+      "seq": 5,
+      "tokens": 13
+    },
+    {
+      "seq": 6,
+      "tokens": 3
+    }
+  ],
+  "balancedBefore": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+  ],
+  "cases": [
+    {
+      "retain": 0,
+      "range": {
+        "start": 2,
+        "end": 5
+      },
+      "tailWeight": 3
+    },
+    {
+      "retain": 3,
+      "range": {
+        "start": 2,
+        "end": 5
+      },
+      "tailWeight": 3
+    },
+    {
+      "retain": 4,
+      "range": {
+        "start": 2,
+        "end": 2
+      },
+      "tailWeight": 32
+    },
+    {
+      "retain": 16,
+      "range": {
+        "start": 2,
+        "end": 2
+      },
+      "tailWeight": 32
+    },
+    {
+      "retain": 17,
+      "range": {
+        "start": 2,
+        "end": 2
+      },
+      "tailWeight": 32
+    },
+    {
+      "retain": 32,
+      "range": {
+        "start": 2,
+        "end": 2
+      },
+      "tailWeight": 32
+    },
+    {
+      "retain": 33,
+      "range": null,
+      "tailWeight": 37
+    }
+  ],
+  "staleMeasurementRejected": true
+}

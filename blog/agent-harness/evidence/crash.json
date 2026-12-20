@@ -1,0 +1,93 @@
+[
+  {
+    "cut": "tool_block",
+    "beforeRecovery": null,
+    "afterRecovery": null,
+    "run": "interrupted",
+    "intents": [],
+    "tools": [
+      [
+        "canceled",
+        null
+      ]
+    ],
+    "reconciliation": false,
+    "effectsPossible": false
+  },
+  {
+    "cut": "after_intent",
+    "beforeRecovery": null,
+    "afterRecovery": null,
+    "run": "interrupted",
+    "intents": [
+      "interrupted"
+    ],
+    "tools": [
+      [
+        "canceled",
+        null
+      ]
+    ],
+    "reconciliation": true,
+    "effectsPossible": true
+  },
+  {
+    "cut": "tool_late_result",
+    "beforeRecovery": "once\n",
+    "afterRecovery": "once\n",
+    "run": "interrupted",
+    "intents": [
+      "interrupted"
+    ],
+    "tools": [
+      [
+        "canceled",
+        null
+      ]
+    ],
+    "reconciliation": true,
+    "effectsPossible": true
+  },
+  {
+    "cut": "next_sample",
+    "beforeRecovery": "once\n",
+    "afterRecovery": "once\n",
+    "run": "queued",
+    "intents": [
+      "completed"
+    ],
+    "tools": [
+      [
+        "completed",
+        "ok"
+      ]
+    ],
+    "reconciliation": false,
+    "effectsPossible": false,
+    "continued": {
+      "run": "succeeded",
+      "toolCount": 1,
+      "visibleResults": [
+        "apply_patch"
+      ],
+      "file": "once\n"
+    }
+  },
+  {
+    "cut": "normal",
+    "beforeRecovery": "once\n",
+    "afterRecovery": "once\n",
+    "run": "succeeded",
+    "intents": [
+      "completed"
+    ],
+    "tools": [
+      [
+        "completed",
+        "ok"
+      ]
+    ],
+    "reconciliation": false,
+    "effectsPossible": false
+  }
+]

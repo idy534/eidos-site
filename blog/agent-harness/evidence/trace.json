@@ -1,0 +1,100 @@
+{
+  "run": "succeeded",
+  "segments": 1,
+  "attempts": [
+    {
+      "step": 1,
+      "stepStatus": "completed",
+      "attempt": 1,
+      "attemptStatus": "completed",
+      "toolCount": 1,
+      "visibleResults": []
+    },
+    {
+      "step": 2,
+      "stepStatus": "completed",
+      "attempt": 1,
+      "attemptStatus": "completed",
+      "toolCount": 1,
+      "visibleResults": [
+        "read_file"
+      ]
+    },
+    {
+      "step": 3,
+      "stepStatus": "completed",
+      "attempt": 1,
+      "attemptStatus": "completed",
+      "toolCount": 1,
+      "visibleResults": [
+        "read_file",
+        "apply_patch"
+      ]
+    },
+    {
+      "step": 4,
+      "stepStatus": "completed",
+      "attempt": 1,
+      "attemptStatus": "completed",
+      "toolCount": 0,
+      "visibleResults": [
+        "read_file",
+        "apply_patch",
+        "read_file"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "check",
+      "name": "read_file",
+      "modelStep": 1,
+      "status": "completed",
+      "outcome": "error",
+      "code": "file_unavailable",
+      "intent": null
+    },
+    {
+      "id": "add",
+      "name": "apply_patch",
+      "modelStep": 2,
+      "status": "completed",
+      "outcome": "success",
+      "code": "ok",
+      "intent": "completed"
+    },
+    {
+      "id": "confirm",
+      "name": "read_file",
+      "modelStep": 3,
+      "status": "completed",
+      "outcome": "success",
+      "code": "ok",
+      "intent": null
+    }
+  ],
+  "stages": [
+    "before_model",
+    "after_model",
+    "before_tool_batch",
+    "after_tool_batch",
+    "before_model",
+    "after_model",
+    "before_tool_batch",
+    "after_tool_batch",
+    "before_model",
+    "after_model",
+    "before_tool_batch",
+    "after_tool_batch",
+    "before_model",
+    "after_model",
+    "run_exited"
+  ],
+  "bytes": [
+    111,
+    110,
+    99,
+    101,
+    10
+  ]
+}

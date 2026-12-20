@@ -1,0 +1,46 @@
+[
+  {
+    "window": 32768,
+    "output": 4096,
+    "margin": 1024,
+    "usable": 27648,
+    "working_set_tokens": 3456,
+    "clearing_trigger_tokens": 20736,
+    "clearing_target_tokens": 15552,
+    "clearing_batch_bytes": 65536,
+    "compaction_trigger_tokens": 24192
+  },
+  {
+    "window": 128000,
+    "output": 8192,
+    "margin": 2560,
+    "usable": 117248,
+    "working_set_tokens": 14656,
+    "clearing_trigger_tokens": 65536,
+    "clearing_target_tokens": 49152,
+    "clearing_batch_bytes": 65536,
+    "compaction_trigger_tokens": 102592
+  },
+  {
+    "window": 128000,
+    "output": 32768,
+    "margin": 2560,
+    "usable": 92672,
+    "working_set_tokens": 11584,
+    "clearing_trigger_tokens": 65536,
+    "clearing_target_tokens": 49152,
+    "clearing_batch_bytes": 65536,
+    "compaction_trigger_tokens": 81088
+  },
+  {
+    "window": 1000000,
+    "output": 64000,
+    "margin": 8192,
+    "usable": 927808,
+    "working_set_tokens": 32768,
+    "clearing_trigger_tokens": 262144,
+    "clearing_target_tokens": 196608,
+    "clearing_batch_bytes": 262144,
+    "compaction_trigger_tokens": 895040
+  }
+]

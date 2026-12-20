@@ -1,0 +1,138 @@
+[
+  {
+    "case": "claim",
+    "input": "42",
+    "samples": 2,
+    "tools": [
+      [
+        "update_goal",
+        "goal_declaration_recorded"
+      ]
+    ],
+    "run": "succeeded",
+    "goal": "complete",
+    "reason": "model_declared",
+    "accepted": true
+  },
+  {
+    "case": "claim",
+    "input": "24",
+    "samples": 2,
+    "tools": [
+      [
+        "update_goal",
+        "goal_declaration_recorded"
+      ]
+    ],
+    "run": "succeeded",
+    "goal": "complete",
+    "reason": "model_declared",
+    "accepted": false
+  },
+  {
+    "case": "claim",
+    "input": null,
+    "samples": 2,
+    "tools": [
+      [
+        "update_goal",
+        "goal_declaration_recorded"
+      ]
+    ],
+    "run": "succeeded",
+    "goal": "complete",
+    "reason": "model_declared",
+    "accepted": false
+  },
+  {
+    "case": "declare-first",
+    "input": "42",
+    "samples": 3,
+    "tools": [
+      [
+        "declare_outputs",
+        "ok"
+      ],
+      [
+        "update_goal",
+        "goal_declaration_recorded"
+      ]
+    ],
+    "run": "succeeded",
+    "goal": "complete",
+    "reason": "model_declared",
+    "accepted": true
+  },
+  {
+    "case": "declare-first",
+    "input": "24",
+    "samples": 3,
+    "tools": [
+      [
+        "declare_outputs",
+        "ok"
+      ],
+      [
+        "update_goal",
+        "goal_declaration_recorded"
+      ]
+    ],
+    "run": "succeeded",
+    "goal": "complete",
+    "reason": "model_declared",
+    "accepted": false
+  },
+  {
+    "case": "declare-first",
+    "input": null,
+    "samples": 3,
+    "tools": [
+      [
+        "declare_outputs",
+        "file_unavailable"
+      ],
+      [
+        "update_goal",
+        "goal_declaration_recorded"
+      ]
+    ],
+    "run": "succeeded",
+    "goal": "complete",
+    "reason": "model_declared",
+    "accepted": false
+  },
+  {
+    "case": "read-last",
+    "input": "42",
+    "samples": 3,
+    "tools": [
+      [
+        "update_goal",
+        "goal_declaration_recorded"
+      ],
+      [
+        "read_file",
+        "ok"
+      ]
+    ],
+    "run": "succeeded",
+    "goal": "active",
+    "reason": null,
+    "accepted": true
+  },
+  {
+    "case": "no-evidence",
+    "input": "42",
+    "samples": 2,
+    "tools": [
+      [
+        "update_goal",
+        "goal_evidence_required"
+      ]
+    ],
+    "run": "succeeded",
+    "goal": "active",
+    "reason": null,
+    "accepted": true
+  }
+]

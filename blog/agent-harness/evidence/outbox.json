@@ -1,0 +1,32 @@
+[
+  {
+    "fault": false,
+    "storedTitleEvents": 1,
+    "beforeRestart": 1,
+    "pendingBeforeRestart": 0,
+    "observations": [
+      {
+        "title": "one-title",
+        "hasEventId": false
+      }
+    ],
+    "pendingAfterRetry": 0
+  },
+  {
+    "fault": true,
+    "storedTitleEvents": 1,
+    "beforeRestart": 1,
+    "pendingBeforeRestart": 1,
+    "observations": [
+      {
+        "title": "one-title",
+        "hasEventId": false
+      },
+      {
+        "title": "one-title",
+        "hasEventId": false
+      }
+    ],
+    "pendingAfterRetry": 0
+  }
+]
