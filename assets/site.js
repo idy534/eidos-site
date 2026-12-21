@@ -16,7 +16,7 @@ for (const box of document.querySelectorAll(".install")) {
   }
   for (const button of box.querySelectorAll(".copy")) {
     button.addEventListener("click", async () => {
-      const text = button.parentElement.querySelector("code").textContent;
+      const text = [...button.parentElement.querySelectorAll("code > span")].map((line) => line.textContent).join("\n");
       try {
         await navigator.clipboard.writeText(text);
         button.textContent = "已复制";

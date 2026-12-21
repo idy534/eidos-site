@@ -22,10 +22,26 @@
 <h1>让想法拥有<br><strong>可执行的形态</strong></h1></div>
 <div><p class="lead">Eidos 是面向软件工作的桌面 Agent。把任务交给它，它在你的本地项目里读代码、改文件、运行测试；写入和命令可以先经你批准，每处改动都能逐行审查，也能回退。</p>
 <div class="install" id="install">
-<div class="tabs" role="tablist" aria-label="安装方式"><button type="button" role="tab" aria-selected="true" aria-controls="via-script" id="tab-script">安装脚本</button><button type="button" role="tab" aria-selected="false" aria-controls="via-brew" id="tab-brew">Homebrew</button></div>
-<div class="cmd" id="via-script" role="tabpanel" aria-labelledby="tab-script"><span class="prompt" aria-hidden="true">$</span><code>curl -fsSL https://raw.githubusercontent.com/idy534/homebrew-eidos/main/install.sh | bash</code><button type="button" class="copy">复制</button></div>
-<div class="cmd" id="via-brew" role="tabpanel" hidden aria-labelledby="tab-brew"><span class="prompt" aria-hidden="true">$</span><code>brew install --cask idy534/eidos/eidos</code><button type="button" class="copy">复制</button></div>
+<div class="tabs" role="tablist" aria-label="安装方式">
+<span class="group" role="none"><span class="os" aria-hidden="true">macOS</span><button type="button" role="tab" aria-selected="true" aria-controls="via-script" id="tab-script" aria-label="macOS 安装脚本">安装脚本</button><button type="button" role="tab" aria-selected="false" aria-controls="via-brew" id="tab-brew" aria-label="macOS Homebrew">Homebrew</button></span>
+<span class="group" role="none"><span class="os" aria-hidden="true">Windows</span><button type="button" role="tab" aria-selected="false" aria-controls="via-win" id="tab-win" aria-label="Windows 源码运行，适配中">源码运行<small>适配中</small></button></span>
+</div>
+<div class="panel" id="via-script" role="tabpanel" aria-labelledby="tab-script">
+<div class="cmd"><code><span>curl -fsSL https://raw.githubusercontent.com/idy534/homebrew-eidos/main/install.sh | bash</span></code><button type="button" class="copy">复制</button></div>
 <p class="note"><a href="https://github.com/idy534/Eidos/releases">版本说明 ↗</a></p>
+</div>
+<div class="panel" id="via-brew" role="tabpanel" aria-labelledby="tab-brew" hidden>
+<div class="cmd"><code><span>brew install --cask idy534/eidos/eidos</span></code><button type="button" class="copy">复制</button></div>
+<p class="note"><a href="https://github.com/idy534/Eidos/releases">版本说明 ↗</a></p>
+</div>
+<div class="panel" id="via-win" role="tabpanel" aria-labelledby="tab-win" hidden>
+<div class="cmd"><code><span>git clone https://github.com/idy534/Eidos.git</span>
+<span>cd Eidos</span>
+<span>pnpm install</span>
+<span>uv sync --locked --python 3.12</span>
+<span>pnpm start</span></code><button type="button" class="copy">复制</button></div>
+<p class="note">Windows 版仍在适配，暂无安装包，需从源码启动。需要 Windows 11 x64、Node.js 22.12+、pnpm 11、uv 和 Python 3.12。<a href="https://github.com/idy534/Eidos/blob/main/DEVELOPMENT.md">开发指南 ↗</a></p>
+</div>
 </div></div>
 </section>
 
