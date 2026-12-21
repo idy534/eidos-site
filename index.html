@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eidos · 桌面 Agent Runtime</title>
-<meta name="description" content="在本地工作区阅读代码、运行命令、审查修改。探索 Eidos 源码、技术博客与实验。">
+<title>Eidos · 开源 macOS 桌面 Agent</title>
+<meta name="description" content="Eidos 是面向软件工作的开源 macOS 桌面 Agent：在本地项目里读代码、改文件、运行测试，写入前可审批，改动可审查、可回退。">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="./assets/eidos-app-icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="./assets/site.js" defer></script>
 </head>
 <body>
 <header>
@@ -15,17 +17,41 @@
 <nav aria-label="主导航"><a href="./" aria-current="page">首页</a><a href="./blog/">博客</a><a href="./guide/">文档</a><a href="https://github.com/idy534/Eidos">GitHub ↗</a></nav>
 </header>
 <main>
-<section class="hero">
-<div><p class="kicker">EIDOS　/　AGENT RUNTIME</p>
-<h1>让想法拥有<br><strong>可执行的形态</strong></h1>
-<p class="lead">Eidos 把项目、会话和本地工作区放在同一个桌面。让 Agent 读代码、改文件、运行命令，你可以审批操作，查看差异，回退修改。</p>
-<div class="actions"><a class="primary" href="https://github.com/idy534/Eidos/releases/latest">下载 macOS 版 <span>↗</span></a><a class="out" href="guide/">查看文档 →</a></div></div>
-<a class="shot" href="assets/eidos-workbench.png" aria-label="查看桌面工作区大图"><img alt="Eidos 桌面会话界面，使用示例数据" src="assets/eidos-workbench.png" width="2880" height="1736"></a>
+<section class="top">
+<div><p class="kicker">开源　/　macOS 桌面 Agent</p>
+<h1>让想法拥有<br><strong>可执行的形态</strong></h1></div>
+<div><p class="lead">Eidos 是面向软件工作的桌面 Agent。把任务交给它，它在你的本地项目里读代码、改文件、运行测试；写入和命令可以先经你批准，每处改动都能逐行审查，也能回退。</p>
+<div class="install" id="install">
+<div class="tabs" role="tablist" aria-label="安装方式"><button type="button" role="tab" aria-selected="true" aria-controls="via-script" id="tab-script">安装脚本</button><button type="button" role="tab" aria-selected="false" aria-controls="via-brew" id="tab-brew">Homebrew</button></div>
+<div class="cmd" id="via-script" role="tabpanel" aria-labelledby="tab-script"><span class="prompt" aria-hidden="true">$</span><code>curl -fsSL https://raw.githubusercontent.com/idy534/homebrew-eidos/main/install.sh | bash</code><button type="button" class="copy">复制</button></div>
+<div class="cmd" id="via-brew" role="tabpanel" hidden aria-labelledby="tab-brew"><span class="prompt" aria-hidden="true">$</span><code>brew install --cask idy534/eidos/eidos</code><button type="button" class="copy">复制</button></div>
+<p class="note"><a href="https://github.com/idy534/Eidos/releases">版本说明 ↗</a></p>
+</div></div>
 </section>
+
+<figure class="showcase">
+<a class="frame" href="assets/eidos-session.png" aria-label="查看大图"><span class="screen">
+<img src="assets/eidos-session.png" srcset="assets/eidos-session-1440.png 1440w, assets/eidos-session.png 2880w" sizes="(max-width: 1322px) 90vw, 1190px" width="2880" height="1800" alt="Eidos 会话：用户要求修复退款金额少 1 分钱；Agent 搜索并读取代码，解释原因，两次修改都经过批准，运行测试 4 passed；右侧是 refund.py 的逐行差异。">
+<i class="pin" style="left:37.2%;top:31.2%">1</i>
+<i class="pin" style="left:42.2%;top:49.2%">2</i>
+<i class="pin" style="left:35.4%;top:64%">3</i>
+<i class="pin" style="left:73%;top:31.6%">4</i>
+</span></a>
+<figcaption>Eidos 0.6.5 界面，项目与对话为示例数据。</figcaption>
+</figure>
+
+<ol class="legend">
+<li><b>1</b><h3>每一步都看得见</h3><p>搜索、读取、编辑和命令按步骤记录，展开就是原始输入和输出。</p></li>
+<li><b>2</b><h3>动手前先问你</h3><p>改文件、跑命令前可以要求批准；macOS Seatbelt 沙盒限制高风险操作。</p></li>
+<li><b>3</b><h3>用测试结果说话</h3><p>命令的输出和退出码原样保存在本机，结论能回到具体证据。</p></li>
+<li><b>4</b><h3>改动可审查、可回退</h3><p>差异按最近一轮和整个任务汇总；检查点支持回退（Rewind）与分叉（Fork）。</p></li>
+</ol>
+<p class="more"><strong>还支持</strong><span>中断后恢复</span><span>Worktree 并行任务</span><span>Skill 与 Plugin</span><span>MCP</span><span>Hooks</span><span>定时任务</span><span>钉钉 · 飞书 · 企业微信</span><a class="out" href="https://github.com/idy534/Eidos/blob/main/README.zh-CN.md">完整说明 →</a></p>
+
 <section class="feature">
 <a class="art" href="blog/agent-harness/" aria-label="打开一行补丁之后"><img src="blog/agent-harness/figures/cover.svg" width="580" height="432" alt="写入前与写入后中断的两种结果"></a>
-<div><p class="kicker">技术专栏　/　19 篇</p><h2>一行补丁之后</h2>
-<p class="lead">文件写完了，进程却在保存结果前退出。重启后，Agent 还敢再写一次吗？从一次故障出发，读懂 Agent Harness 的执行、恢复与验收。</p>
+<div><p class="kicker">技术博客　/　19 篇</p><h2>一行补丁之后</h2>
+<p class="lead">文件写完了，进程却在保存结果前退出。重启后，Agent 还敢再写一次吗？以 Eidos 的源码为主线，从一次故障出发，读懂 Agent Harness 的执行、恢复与验收。</p>
 <div class="actions"><a class="primary" href="blog/agent-harness/">阅读专栏 <span>→</span></a><a class="out" href="blog/agent-harness/#c09-demo">回放中断实验</a></div></div>
 </section>
 </main>

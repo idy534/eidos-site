@@ -6,6 +6,8 @@
 
 我用固定脚本把这件事做成了[第一个实验](chapters/01-what-finished.md)。随后我又让进程消失在文件写入前后，给相同的通知制造两次投递，把两个仓库放进同一个工作区，再让一段暂停的程序收到“拒绝”。逐个拆开这些例子，能看清模型周围那套运行系统究竟要做哪些决定。
 
+专栏以 [Eidos](https://eidos.cn.com/) 的源码为主线。Eidos 是一个开源的 macOS 桌面 Agent Runtime：Agent 在本地项目里读代码、改文件、运行命令，Runtime 负责审批、沙盒、持久化和中断恢复。文中另外对照了 Codex、DeepSeek Harness 和 LangGraph 的实现。
+
 [打开离线阅读版](index.html) · [打印版 PDF](Agent-Harness.pdf) · [实验手册](LABS.md) · [术语与源码导航](GUIDE.md) · [十题自测](PRACTICE.md) · [逐条源码索引](evidence/sources.csv)
 
 ## 从哪一篇读起

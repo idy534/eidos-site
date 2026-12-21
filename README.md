@@ -7,8 +7,9 @@
 | [index.html](index.html) | 产品首页 |
 | [blog/](blog/index.html) | 博客与专栏目录 |
 | [blog/agent-harness/](blog/agent-harness/README.md) | 《一行补丁之后》全套文章、程序、图解与实验记录 |
-| [guide/](guide/index.html) | 项目说明、开发资料、实验与离线下载 |
-| [assets/](assets/) | 站点样式、Eidos 标识和使用示例数据的工作台截图 |
+| [guide/](guide/index.html) | 安装入口、项目说明、开发资料、实验与离线下载 |
+| [assets/](assets/) | 站点样式、脚本、Eidos 标识和使用示例数据的会话截图 |
+| [tools/showcase/](tools/showcase/README.md) | 重新生成首页会话截图的示例数据与截图脚本 |
 
 ## 本地查看
 

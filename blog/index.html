@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>技术博客 · Eidos</title>
-<meta name="description" content="从源码和可复现实验学习 Agent Harness。">
+<meta name="description" content="Eidos 的技术博客：从源码和可复现实验拆解桌面 Agent 的执行、审批、恢复与验收。">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="../assets/eidos-app-icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
@@ -15,13 +15,16 @@
 <nav aria-label="主导航"><a href="../">首页</a><a href="../blog/" aria-current="page">博客</a><a href="../guide/">文档</a><a href="https://github.com/idy534/Eidos">GitHub ↗</a></nav>
 </header>
 <main>
-<div class="intro"><p class="kicker">EIDOS　/　ENGINEERING</p><h1>技术博客</h1></div>
+<div class="intro"><p class="kicker">EIDOS　/　ENGINEERING</p><h1>技术博客</h1>
+<p class="lead">Eidos 是一个开源的 macOS 桌面 Agent：它在你的本地项目里读代码、改文件、运行命令，Runtime 负责审批、沙盒、持久化和中断恢复。这里的文章拆解这些机制怎样实现，每个结论都能对照源码，或用实验复现。</p>
+<div class="actions"><a class="out" href="../">了解 Eidos 并安装 →</a></div></div>
 <section class="feature">
 <a class="art" href="agent-harness/" aria-label="打开一行补丁之后"><img src="agent-harness/figures/cover.svg" width="580" height="432" alt="写入前与写入后中断的两种结果"></a>
 <div><p class="kicker">技术专栏　/　19 篇</p><h2>一行补丁之后</h2>
 <p class="lead">文件写完了，进程却在保存结果前退出。重启后，Agent 还敢再写一次吗？从一次故障出发，读懂 Agent Harness 的执行、恢复与验收。</p>
 <div class="actions"><a class="primary" href="agent-harness/">阅读专栏 <span>→</span></a><a class="out" href="agent-harness/#c09-demo">回放中断实验</a></div></div>
-</section><section class="index"><h2>模型与运行时</h2>
+</section>
+<section class="index"><h2>模型与运行时</h2>
 <a class="line" href="agent-harness/#c01"><span class="number">01</span><div><strong>模型说完成了，文件在哪里？</strong></div><span>→</span></a>
 <a class="line" href="agent-harness/#c02"><span class="number">02</span><div><strong>一次发送，为什么可能唤醒模型很多次？</strong></div><span>→</span></a>
 <a class="line" href="agent-harness/#c03"><span class="number">03</span><div><strong>流断在半句话，下一次要重试什么？</strong></div><span>→</span></a>

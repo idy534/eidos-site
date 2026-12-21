@@ -125,6 +125,7 @@ def home():
     <h1>一行补丁之后</h1>
     <p class="subtitle">从源码读懂 Agent Harness</p>
     <p class="lead">文件已经写入，程序却没来得及保存结果。<br class="wide">重启之后，Agent 还敢再写一次吗？</p>
+    <p class="project">以开源桌面 Agent <a href="https://eidos.cn.com/" target="_blank" rel="noopener">Eidos</a> 的源码为主线。Eidos 让 Agent 在本地项目里读代码、改文件、运行命令，并负责审批、沙盒和中断恢复。</p>
     <div class="begin"><a class="primary" href="#c01">从第一篇读起　→</a><a class="quiet" href="#c09-demo">先看中断实验 <span>↗</span></a></div>
     <a class="resume" id="resume" hidden></a>
    </div>
