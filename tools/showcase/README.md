@@ -5,7 +5,7 @@
 1. 在 Eidos 仓库为要展示的版本建临时 worktree，并安装依赖。
 
    ```sh
-   git worktree add --detach ../eidos-showcase v0.6.5
+   git worktree add --detach ../eidos-showcase v0.6.6
    cd ../eidos-showcase && pnpm install --frozen-lockfile
    ```
 
